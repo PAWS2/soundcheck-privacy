@@ -34,7 +34,7 @@
 <body>
 <main>
 <h1>Sound Check Pro for Android: privacy policy</h1>
-<p class="meta">Last updated: 23 December 2026</p>
+<p class="meta">Last updated: 24 December 2026</p>
 
 <div class="short">
   <p><strong>The short version</strong></p>
@@ -65,7 +65,8 @@ settings back from the same address. If you switch on &ldquo;Allow changes&rdquo
 mixer, and only when you tell it to. Nothing is sent to me, to Google, or to any other company or server.</p>
 <p>The app declares Android&rsquo;s &ldquo;Internet&rdquo; permission only because Android counts sending messages to a
 device on your own Wi-Fi as using the internet. It also asks to see which network is connected, so that it can send its messages
-over the Wi-Fi that the mixer is on. The app has no web view and no outside libraries, and it does not contact any website.
+over the Wi-Fi that the mixer is on. The app shows its newer screens in a web view (a small browser window inside the app). That web view can only open the app&rsquo;s own
+engine, which runs on your phone and answers only the app itself (the address 127.0.0.1 is your phone itself). The app does not contact any website.
 The one exception is a button: if you press &ldquo;Privacy policy&rdquo; in the About box, your own web browser opens this page.</p>
 
 <h2>What stays on your phone</h2>
@@ -73,6 +74,7 @@ The one exception is a button: if you press &ldquo;Privacy policy&rdquo; in the 
   <thead><tr><th>What</th><th>Why</th></tr></thead>
   <tbody>
     <tr><td>The last mixer address and mixer model you typed in</td><td>So you do not have to type them again.</td></tr>
+    <tr><td>Settings and things you choose to save in the Mac-style screens (for example the theme, venue presets, snapshots and reports)</td><td>So you can use them again later. They stay in the app&rsquo;s own storage on your phone.</td></tr>
     <tr><td>Sounds you save (the mixer&rsquo;s EQ, low cut, compressor, gate, channel names, faders, mutes and gains at that moment)</td><td>So you can put them back later and compare them. They are settings, not recordings.</td></tr>
     <tr><td>A short note about the last problem, if the app had one: the app version, the Android version, the make and model of your phone, the time, and the technical error text. The error text can include a network address, such as the mixer&rsquo;s, if the problem was about connecting</td><td>So the app can show it to you. It leaves your phone only if you press Copy and then send it to someone yourself. You can remove it with the Clear button.</td></tr>
   </tbody>
@@ -85,7 +87,7 @@ Google account.</p>
   <li>There are no accounts and no sign-in.</li>
   <li>There are no adverts.</li>
   <li>There are no analytics, tracking or advertising identifiers.</li>
-  <li>The app uses no outside software kits (SDKs) from other companies.</li>
+  <li>The app contains two open-source parts made by other people: Chaquopy (it runs the app&rsquo;s Python code on your phone) and numpy (a maths library). They run only on your phone and collect and send nothing. The app has no analytics, advertising or tracking kits.</li>
   <li>The app does not ask for your location, contacts, photos, files, camera or phone number.</li>
   <li>I do not sell or share your information. The app collects none, and I use the little that Google tells me about a sale only as described above.</li>
 </ul>
