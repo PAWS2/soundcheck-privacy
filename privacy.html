@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound Check Pro for Android: privacy policy</title>
+<meta name="description" content="Privacy policy for the Android app Sound Check Pro, by Darren Morgan, PP Records UK.">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; margin: 0; background: #f6f8fc; color: #14213d; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.25rem; margin: 2.2rem 0 .5rem; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.3rem; }
+  .meta { color: #4b5b7a; margin: 0 0 1.5rem; }
+  .short { background: #e6eefc; border-left: 4px solid #2457dd; padding: .75rem 1rem; border-radius: 6px; }
+  .short p { margin: .25rem 0; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .5rem .6rem; border-bottom: 1px solid #c7d2e8; }
+  th { background: #e6eefc; }
+  a { color: #1a47b8; }
+  footer { margin-top: 3rem; font-size: .9rem; color: #4b5b7a; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0c1114; color: #e8eef7; }
+    .meta, footer { color: #9fb0c8; }
+    .short, th { background: #14233d; }
+    .short { border-left-color: #6ea6f5; }
+    th, td { border-bottom-color: #2a3a55; }
+    a { color: #8db8ff; }
+  }
+</style>
+</head>
+<body>
+<main>
+<h1>Sound Check Pro for Android: privacy policy</h1>
+<p class="meta">Last updated: 23 December 2026</p>
+
+<div class="short">
+  <p><strong>The short version</strong></p>
+  <p>Sound Check Pro does not collect your personal information. It has no accounts, no adverts and no tracking.
+  The sound from your microphone is worked out on your phone and is never recorded or sent anywhere.
+  The only thing the app sends over the network is its control messages to the mixer whose address you type in.</p>
+</div>
+
+<h2>Who I am</h2>
+<p>Sound Check Pro (app id <code>uk.co.pprecords.soundcheck.pro</code>) is made by Darren Morgan, PP Records UK.
+In this page &ldquo;I&rdquo; and &ldquo;me&rdquo; mean Darren Morgan, PP Records UK. You can reach me at
+<a href="mailto:info@pprecords.co.uk">info@pprecords.co.uk</a>.</p>
+<p>This policy is about the Android app Sound Check Pro only.</p>
+
+<h2>The microphone</h2>
+<p>The app asks for permission to use the microphone, so that it can show you a live graph of the sound in the room
+(and, if you plug one in, the sound from a USB audio interface). The sound is worked out on your phone, a fraction of a
+second at a time, to draw the graph and to give advice. It is not recorded, not saved to your phone, and not sent to me
+or to anyone else. The app listens only while you are using its Listen, check or room check pages, and it stops
+when the app is not on the screen.</p>
+<p>The room check plays quiet pink noise through your phone&rsquo;s sound output (its speaker, or whatever it is plugged
+into). This is a sound the app makes itself. It is only played, never stored.</p>
+
+<h2>The network</h2>
+<p>To work with a mixer, the app sends small control messages (they are called OSC messages, sent as UDP) to the address that you
+type in on the first screen, which is normally the address of an X Air mixer on your own Wi-Fi. It reads the mixer&rsquo;s
+settings back from the same address. If you switch on &ldquo;Allow changes&rdquo;, it can also change settings on that
+mixer, and only when you tell it to. Nothing is sent to me, to Google, or to any other company or server.</p>
+<p>The app declares Android&rsquo;s &ldquo;Internet&rdquo; permission only because Android counts sending messages to a
+device on your own Wi-Fi as using the internet. It also asks to see which network is connected, so that it can send its messages
+over the Wi-Fi that the mixer is on. The app has no web view and no outside libraries, and it does not contact any website.
+The one exception is a button: if you press &ldquo;Privacy policy&rdquo; in the About box, your own web browser opens this page.</p>
+
+<h2>What stays on your phone</h2>
+<table>
+  <thead><tr><th>What</th><th>Why</th></tr></thead>
+  <tbody>
+    <tr><td>The last mixer address and mixer model you typed in</td><td>So you do not have to type them again.</td></tr>
+    <tr><td>Sounds you save (the mixer&rsquo;s EQ, low cut, compressor, gate, channel names, faders, mutes and gains at that moment)</td><td>So you can put them back later and compare them. They are settings, not recordings.</td></tr>
+    <tr><td>A short note about the last problem, if the app had one: the app version, the Android version, the make and model of your phone, the time, and the technical error text. The error text can include a network address, such as the mixer&rsquo;s, if the problem was about connecting</td><td>So the app can show it to you. It leaves your phone only if you press Copy and then send it to someone yourself. You can remove it with the Clear button.</td></tr>
+  </tbody>
+</table>
+<p>All of this is kept in the app&rsquo;s own private storage on your phone. The app asks Android not to back it up to your
+Google account.</p>
+
+<h2>What I do not do</h2>
+<ul>
+  <li>There are no accounts and no sign-in.</li>
+  <li>There are no adverts.</li>
+  <li>There are no analytics, tracking or advertising identifiers.</li>
+  <li>The app uses no outside software kits (SDKs) from other companies.</li>
+  <li>The app does not ask for your location, contacts, photos, files, camera or phone number.</li>
+  <li>I do not sell or share your information. The app collects none, and I use the little that Google tells me about a sale only as described above.</li>
+</ul>
+
+<h2>Buying the app, Google Play and Android</h2>
+<p>Sound Check Pro is sold through Google Play. Google, not me, takes your payment and holds your payment details, and I
+do not see your card or bank details. In my sales reports Google may give me limited information about each sale, such as
+the order number, the date, the amount and roughly where the buyer is (the country or region). I use it only for my
+accounts, my tax, refunds and support questions.</p>
+<p>If you get the app from Google Play, Google&rsquo;s own privacy policy applies to your use of Google Play. If you have switched on
+the sharing of usage and diagnostics data in your Android settings, Google may collect crash and performance information
+about apps, and may make a summary of it available to app makers through Google Play Console. That is done by Google and
+not by this app.</p>
+
+<h2>Children</h2>
+<p>Sound Check Pro is a tool for people who run live sound. It is not meant for children, and it does not knowingly collect
+anything from anyone, including children.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>You can say no to the microphone permission, or switch it off later in Android&rsquo;s settings. The pages that listen
+  then say that microphone access is off, and the pages that only talk to the mixer carry on working.</li>
+  <li>You can delete a saved sound inside the app (touch and hold it, or open it and press Delete), and clear the problem note with its
+  Clear button.</li>
+  <li>Removing (uninstalling) the app removes everything it stored on your phone.</li>
+</ul>
+<p>Because the app does not collect your personal information, there is nothing in the app for me to see, correct or delete.
+If you think I hold anything else about you, email me and I will tell you what it is. If you email me,
+I will see your email address and what you write, and I will use them only to reply to you. If you are unhappy with
+how personal information has been handled, you can complain to the UK Information Commissioner&rsquo;s Office
+(<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+
+<h2>Changes to this page</h2>
+<p>If the app changes in a way that affects this policy, I will change this page and its date before the new version of the app
+is released.</p>
+
+<footer>
+  <p>Sound Check Pro. Built by Darren Morgan. Copyright &copy; 2026 Darren Morgan, PP Records UK. All rights reserved.</p>
+  <p>Not affiliated with, or endorsed by, Behringer, Midas or Music Tribe. Behringer, Midas, X Air, X32 and M32 are trademarks of their owners.</p>
+</footer>
+</main>
+</body>
+</html>
