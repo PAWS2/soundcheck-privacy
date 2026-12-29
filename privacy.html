@@ -41,7 +41,7 @@
   <p>Sound Check Pro does not collect your personal information. It has no accounts, no adverts and no tracking.
   The sound from your microphone is worked out on your phone and is never sent anywhere. It is not recorded unless you choose to save a short test clip, and that file stays on your phone.
   Reports and other files you save go to the Downloads folder on your phone, and only when you press a save button.
-  The only thing the app sends over the network is its control messages to the mixer whose address you type in.</p>
+  The only things the app sends over the network are its control messages to your mixer and, when you press Find my mixer, a short question to the devices on your own Wi-Fi.</p>
 </div>
 
 <h2>Who I am</h2>
@@ -63,7 +63,7 @@ into). This is a sound the app makes itself. It is only played, never stored.</p
 
 <h2>The network</h2>
 <p>To work with a mixer, the app sends small control messages (they are called OSC messages, sent as UDP) to the address that you
-type in on the first screen, which is normally the address of an X Air mixer on your own Wi-Fi. It reads the mixer&rsquo;s
+type in on the first screen, which is normally the address of an X Air mixer on your own Wi-Fi. If you press &ldquo;Find my mixer&rdquo; (version 1.2 and newer), or if the app loses touch with your mixer, it asks the devices on your own Wi-Fi whether they are a mixer. Only a mixer answers, and the question never leaves your own network. It reads the mixer&rsquo;s
 settings back from the same address. If you switch on &ldquo;Allow changes&rdquo;, it can also change settings on that
 mixer, and only when you tell it to. Nothing is sent to me, to Google, or to any other company or server.</p>
 <p>The app declares Android&rsquo;s &ldquo;Internet&rdquo; permission only because Android counts sending messages to a
